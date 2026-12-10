@@ -1,0 +1,51 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background:f4f6f8;#33;
+  line-heigh: 1.6;
+}
+
+header {
+  background: #24476b;
+color: white;
+padding: 25x;
+text-align: center;
+}
+
+nav a {
+color: white;
+margin: 10px;
+}
+
+main{
+max-width: 800px;
+margin: 3-px auto;
+padding: 20px;
+}
+
+section{
+background: white;
+padding: 25x;
+margin-bottom: 20px;
+border-radius: 8px
+}
+
+imnput{
+display: block;
+width:100%;
+padding:12px 20px;
+border: none;
+cursor: pounter;
+}
+
+a:focus-visible,
+bitton:focus-visible,
+input:focus-visible{
+outline: 3x solid orange;
+ouline-offset:3px;
+}
+@media (max-width:600px) {
+main{
+margin: 10px;
+}
+}
